@@ -1,0 +1,16 @@
+Hanaden Brand Site Template
+Copyright (c) 2026 Frederick Bloom <devlabs@hanaden.com>
+SPDX-License-Identifier: AGPL-3.0-only
+
+The original template, documentation and examples are licensed under the GNU
+Affero General Public License version 3 only, without warranty. See LICENSE.
+For alternative licensing, contact the copyright holder. No trademark rights
+are granted. Independent third-party components retain their own licenses.
+
+Adapted by Hanaden on 2026-12-24 from the Hanaden V-Universe presentation.
+Changes include parameterized pages, responsive menus and module navigation.
+Original source: https://github.com/hanasaki/hanaden-bwrap-enhanced/tree/main/site
+
+Mermaid: MIT, docs/site/assets/mermaid-LICENSE.txt
+Marked: MIT, tools/marked-LICENSE.txt
+Inter and JetBrains Mono: SIL OFL 1.1, docs/site/assets/fonts/*-LICENSE.txt

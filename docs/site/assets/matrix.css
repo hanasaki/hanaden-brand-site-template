@@ -1,0 +1,17 @@
+
+    .matrix { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; max-width: 650px; margin: 0 auto; }
+    .matrix__cell {
+      display: block; padding: var(--space-md); border-radius: var(--radius-md);
+      background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border-subtle);
+      text-decoration: none; transition: all var(--transition-fast);
+    }
+    .matrix__cell:hover { border-color: var(--accent-green); background: rgba(15, 23, 42, 0.9); transform: translateY(-2px); }
+    .matrix__cell h3 { margin: 0 0 0.2rem 0; font-size: 0.85rem; }
+    .matrix__cell p { color: var(--text-muted); font-size: 0.72rem; margin: 0 0 0.4rem 0; line-height: 1.35; }
+    .matrix__tags { display: flex; flex-wrap: wrap; gap: 3px; }
+    .matrix__tag { font-size: 0.62rem; padding: 1px 5px; border-radius: 3px; background: rgba(59, 245, 169, 0.06); color: var(--text-dim); }
+    .matrix__label { font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 0.3rem; }
+    .matrix__label--biz { color: var(--accent-green); }
+    .matrix__label--tech { color: var(--accent-cyan); }
+    @media (max-width: 600px) { .matrix { grid-template-columns: 1fr; } }
+  

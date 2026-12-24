@@ -1,0 +1,17 @@
+# Discovery
+
+Find a newly added guide without editing a menu.
+
+{{flow}}
+
+| Module | Input | Output |
+|---|---|---|
+| **Discovery** | A nested Markdown file with a title | One page and one matching menu entry |
+| [Navigation](navigation.html) | The current module, audience and subject | The corresponding page with two active selectors |
+| [Rendering](rendering.html) | Markdown, templates and local assets | A portable document with a stable URL |
+
+## Reader outcome
+
+A missing guide can prevent a customer from finding an otherwise supported capability.
+
+[Review this module’s release checks](../../project-sdlc/modules/discovery.html)
