@@ -1,3 +1,4 @@
+/* Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only */
 
     .matrix { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; max-width: 650px; margin: 0 auto; }
     .matrix__cell {

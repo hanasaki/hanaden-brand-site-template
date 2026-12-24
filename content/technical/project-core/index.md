@@ -34,3 +34,7 @@ Open **docs/site/index.html**, choose Technical and Product, then find Ping unde
 ## 4. Distribute
 
 Copy the entire docs/site directory to a static host or deliver it as a compressed archive. Extract before opening. Check the destination from a reader’s account and verify [acceptance criteria](../project-sdlc/acceptance.html).
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

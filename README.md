@@ -36,3 +36,7 @@ The presentation derives from [V-Universe](https://github.com/hanasaki/hanaden-b
 Copyright © 2026 Frederick Bloom. [AGPL-3.0-only](LICENSE). See [NOTICE](NOTICE) for third-party terms and alternative licensing inquiries.
 
 Run `bash package-source.sh` after rebuilding and before publishing. The footer source link intentionally makes the template source, content, tests and bundled assets available to site visitors. Review these files before enabling Pages. Never put credentials or drafts in the publishing inputs.
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

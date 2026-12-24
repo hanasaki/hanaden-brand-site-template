@@ -15,3 +15,7 @@ Keep the selected module when a reader changes perspective.
 A reviewer should be able to switch from engineering detail to business impact without searching for the same subject twice. Block release if the acceptance check fails. The product owner confirms the outcome.
 
 [Read acceptance criteria](../../../technical/project-sdlc/acceptance.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

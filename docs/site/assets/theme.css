@@ -1,3 +1,4 @@
+/* Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only */
 :root{--max-width:1320px;--sidebar-width:194px;--text-muted:#a1b1c9;--text-dim:#93a5bf;--text-secondary:#bdcbe0;--accent-amber:#ffda75}
 body{overflow-x:visible}
 .nav__site-nav{color:var(--accent-amber);font-weight:600}

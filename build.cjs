@@ -1,3 +1,4 @@
+/* Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only */
 // Build trusted Markdown sources. Nothing is fetched during generation.
 const fs=require('node:fs'), path=require('node:path').posix, marked=require('./tools/marked.min.js');
 const read=file=>fs.readFileSync(file,'utf8');
@@ -46,6 +47,8 @@ function pageList(folder){
   });
 }
 function article(md){
+  // The common page footer already carries the source document notice.
+  md = md.replace(/\n---\n\nCopyright © 2026 Frederick Bloom [^\n]*\s*$/, '');
   const ids=new Set();
   return marked.parse(md).replace(/<h2>(.*?)<\/h2>/g,(_,heading)=>{
     let id=slug(heading);while(ids.has(id))id+='-2';ids.add(id);

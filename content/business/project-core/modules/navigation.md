@@ -15,3 +15,7 @@ Keep the selected module when a reader changes perspective.
 A reviewer should be able to switch from engineering detail to business impact without searching for the same subject twice.
 
 [Review this module’s release checks](../../project-sdlc/modules/navigation.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

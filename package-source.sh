@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only
 # Package only the distributed source, never the checkout or its history.
 set -euo pipefail
 cd "$(dirname "$0")"

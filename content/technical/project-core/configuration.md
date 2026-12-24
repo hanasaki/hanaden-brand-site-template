@@ -38,3 +38,7 @@ The included PDFs are edition snapshots. Replace them with new files when changi
 Add its ID and display name to the two module arrays. Place a matching modules/ID.md under each of the four routes. Include the flow placeholder used by the existing modules to display the linked processing stages. Changing either header selection keeps the module path. Add links in the Markdown comparison tables where needed.
 
 The generated HTML lives in docs/site. Keep assets and files there. Publish only reviewed content. The builder removes obsolete pages it generated, leaving manually maintained resources intact.
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

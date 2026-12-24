@@ -15,3 +15,7 @@ Read the same guide online and from an extracted folder.
 Portable documentation lets a team review a release in a disconnected environment.
 
 [Review this module’s release checks](../../project-sdlc/modules/rendering.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

@@ -18,3 +18,7 @@ Reuse a working feature when it meets the requirement. Configure a difference be
 ## Acceptance
 
 A successful build cannot prove that a reviewer can reach the site. Check the actual URL from a reader session. Keep the change open if the target is inaccessible.
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

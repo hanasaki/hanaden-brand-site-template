@@ -15,3 +15,7 @@ Find a newly added guide without editing a menu.
 Scan the route tree and sort paths with numeric ordering. Read the first H1 for each label.
 
 [Review this module’s release checks](../../project-sdlc/modules/discovery.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

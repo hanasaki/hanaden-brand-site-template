@@ -19,3 +19,7 @@ Use these cases on each release. A passing result needs a build identity, a targ
 ## Review gates
 
 Check small phones, landscape tablets, desktops and 200% zoom. Fail the build for broken local links. Block release for unreadable content, hidden navigation, accidental disclosure or a missing review URL.
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

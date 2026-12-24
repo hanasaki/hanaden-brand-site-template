@@ -15,3 +15,7 @@ Find a newly added guide without editing a menu.
 A missing guide can prevent a customer from finding an otherwise supported capability. Block release if the acceptance check fails. The product owner confirms the outcome.
 
 [Read acceptance criteria](../../../technical/project-sdlc/acceptance.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

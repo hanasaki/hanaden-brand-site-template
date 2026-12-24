@@ -15,3 +15,7 @@ Keep the selected module when a reader changes perspective.
 Keep the module path relative to its section. Change one dimension of the route matrix and resolve the path under the destination section.
 
 [Review this module’s release checks](../../project-sdlc/modules/navigation.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

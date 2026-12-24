@@ -15,3 +15,7 @@ Read the same guide online and from an extracted folder.
 Open Architecture offline. Verify the diagram and the source fallback for malformed input. Disable scripting and confirm ordinary links still work. Record the tested revision, actual output and pass or failure.
 
 [Read acceptance criteria](../../../technical/project-sdlc/acceptance.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

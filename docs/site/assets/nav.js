@@ -1,3 +1,4 @@
+/* Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only */
 /* (c) 2026-* Frederick Bloom — Hanaden — nav.js */
 /* DRY component system: footer injection, sidebar, mermaid, particles */
 (function () {

@@ -14,3 +14,7 @@ The branch publication root is docs. The portal lives in site beneath it. Select
 ## Recovery
 
 Revert the faulty change as a new commit, including its generated pages. Confirm the prior URLs, downloads and navigation work. Keep the failed example in the regression suite.
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

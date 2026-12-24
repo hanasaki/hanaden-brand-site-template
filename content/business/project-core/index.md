@@ -16,3 +16,7 @@ Use the same site for a product overview, a technical reference and the decision
 Product covers capabilities. SDLC covers the delivery process. Business explains the outcome and Technical gives the implementation detail. Change one choice while retaining the other. On module pages the selected module travels with you.
 
 Use Site Navigation to return to the directory. The right-hand menu becomes Section pages on narrow screens. Each footer offers the same two PDF downloads.
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

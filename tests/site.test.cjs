@@ -1,3 +1,4 @@
+/* Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only */
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -62,4 +63,14 @@ test('flow, table and active state point to the same module', t => {
   assert.match(html, /href="navigation.html" aria-current="page">Navigation/);
   assert.match(html, /<strong>Navigation<\/strong>/);
   assert.match(html, /href="rendering.html"/);
+});
+
+test('first-party files preserve attribution', () => {
+  const vendor = /^(tools\/marked|docs\/site\/assets\/(fonts\/|mermaid)|LICENSE$|docs\/site\/files\/)/;
+  for (const name of ['build.cjs','check.cjs','site.toml','CHARTER.md','README.md','NOTICE','package-source.sh',
+    ...['theme','docs','content','tests'].flatMap(dir => fs.readdirSync(dir,{recursive:true}).map(file=>dir+'/'+file))]) {
+    if (!vendor.test(name) && fs.statSync(name).isFile() && /(?:\.(cjs|css|js|svg|md|html|toml|sh)|NOTICE)$/.test(name)) {
+      assert.match(fs.readFileSync(name,'utf8'), /(?:©|Copyright).*Frederick Bloom/, name);
+    }
+  }
 });

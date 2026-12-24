@@ -12,3 +12,7 @@ Maintain one portable template for documenting a product and its delivery proces
 - Publish only reviewed content. A private repository does not guarantee a private website.
 
 The repository owner approves promotion from development to main. This project contains no consuming product implementation.
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

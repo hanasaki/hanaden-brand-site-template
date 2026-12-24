@@ -15,3 +15,7 @@ Find a newly added guide without editing a menu.
 Add api/ping.md, rebuild, then remove it and rebuild. Verify that neither a dead link nor a stale page survives. Record the tested revision, actual output and pass or failure.
 
 [Read acceptance criteria](../../../technical/project-sdlc/acceptance.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

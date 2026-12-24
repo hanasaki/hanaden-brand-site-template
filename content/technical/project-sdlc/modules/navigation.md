@@ -15,3 +15,7 @@ Keep the selected module when a reader changes perspective.
 From Technical Product select Business, then SDLC. Confirm that Navigation remains selected after each change and after reload. Record the tested revision, actual output and pass or failure.
 
 [Read acceptance criteria](../../../technical/project-sdlc/acceptance.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

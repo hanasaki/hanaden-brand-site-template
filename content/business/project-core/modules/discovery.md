@@ -15,3 +15,7 @@ Find a newly added guide without editing a menu.
 A missing guide can prevent a customer from finding an otherwise supported capability.
 
 [Review this module’s release checks](../../project-sdlc/modules/discovery.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

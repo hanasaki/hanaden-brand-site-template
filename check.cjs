@@ -1,3 +1,4 @@
+/* Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only */
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const read=f=>fs.readFileSync(f,'utf8');
 const pages=fs.readdirSync('docs/site',{recursive:true}).filter(p=>p.endsWith('.html'));

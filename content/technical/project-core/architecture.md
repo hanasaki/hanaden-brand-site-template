@@ -26,3 +26,7 @@ The original four-way selector and right-hand menu remain. Navigation entries no
 ## Limits
 
 Static hosting cannot enumerate new files on its own. Rebuild after edits. This package does not provide access control. Use the hosting service to restrict distribution. This portal ships with browser assets and PDF snapshots.
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only

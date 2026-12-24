@@ -15,3 +15,7 @@ Read the same guide online and from an extracted folder.
 Compile Markdown into HTML at build time. Preserve fenced Mermaid source for the browser and initialize the diagram library only on pages that need it.
 
 [Review this module’s release checks](../../project-sdlc/modules/rendering.html)
+
+---
+
+Copyright © 2026 Frederick Bloom · Hanaden | SPDX-License-Identifier: AGPL-3.0-only
