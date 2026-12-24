@@ -5,7 +5,7 @@ A self-documenting static portal with two independent navigation choices, module
 ## GitHub Pages
 
 1. In Settings → Pages → Build and deployment, select **Deploy from a branch**.
-2. Choose **development** and **/docs**, then Save.
+2. Choose **main** and **/docs**, then Save.
 3. Once the Pages deployment succeeds, open [the site](https://hanasaki.github.io/hanaden-brand-site-template/site/). The project root redirects to site/.
 
 Check access and billing before enabling Pages. A private personal repository requires an eligible plan and the resulting site can be public. Do not put internal material under docs. [GitHub publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)

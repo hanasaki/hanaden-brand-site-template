@@ -9,7 +9,7 @@
 
 ## Deployment
 
-The branch publication root is docs. The portal lives in site beneath it. Select development and /docs in the repository Pages settings. Confirm the intended audience before enabling publication. Verify a nested page, refresh it, change audience, then download a PDF.
+The branch publication root is docs. The portal lives in site beneath it. Select main and /docs in the repository Pages settings. Confirm the intended audience before enabling publication. Verify a nested page, refresh it, change audience, then download a PDF.
 
 ## Recovery
 
